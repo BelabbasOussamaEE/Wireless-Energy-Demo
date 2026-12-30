@@ -1,7 +1,7 @@
 # Wireless-Energy-Demo
 Transfer 100W of wireless power to light a 220V 100W lightbulb using the ZVS Mazzilli driver.
 
-In this repo, we document how we built the wireless power transfer demonstration: the ZVS driver, the transmitter and receiver coils, the step-up ferrite transformer, and the final test.
+In this project we only document the construction of the transmitter and receiver coils , as the driver part is covered in the ZVS-DRSST repo.
 
 Here are photos of the project:
 
